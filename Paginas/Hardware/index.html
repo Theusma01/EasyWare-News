@@ -1,0 +1,501 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="auto">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EasyWare News - Notícias sobre hardware, computadores e tecnologia">
+    <title>Hardware - EasyWare News</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="../../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FONTE DOS TÍTULOS -->
+    <link href="https://fonts.googleapis.com/css?family=Playfair+Display:700,900&display=swap" rel="stylesheet">
+
+    <!-- CSS PERSONALIZADO -->
+    <link href="../../blog/blog.css" rel="stylesheet">
+
+    <!-- JAVASCRIPT DO TEMA -->
+    <script src="../../assets/js/color-modes.js"></script>
+
+    <!-- PERSONALIZAÇÕES VISUAIS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .imagem-principal {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .imagem-card {
+            width: 200px;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .imagem-recente {
+            width: 100%;
+            height: 96px;
+            object-fit: cover;
+        }
+
+        .blog-post h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .blog-post p {
+            line-height: 1.7;
+        }
+
+        footer {
+            padding: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO DO SITE -->
+    <div class="container">
+
+        <header class="border-bottom lh-1 py-3">
+
+            <div class="row flex-nowrap justify-content-between align-items-center">
+
+                <div class="col-4 pt-1">
+                    <a class="link-secondary" href="#">Inscreva-se</a>
+                </div>
+
+                <div class="col-4 text-center">
+                    <a class="blog-header-logo text-body-emphasis text-decoration-none"
+                        href="../../blog/index.html">
+                        Easyware News
+                    </a>
+                </div>
+
+                <div class="col-4 d-flex justify-content-end align-items-center">
+                    <a class="link-secondary mx-3" href="#">Pesquisar</a>
+                    <a class="btn btn-sm btn-outline-secondary" href="#">Cadastrar-se</a>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- MENU DE NAVEGAÇÃO -->
+        <div class="nav-scroller py-1 mb-3 border-bottom">
+            <nav class="nav nav-underline justify-content-between">
+
+                <a class="nav-link" href="../../blog/index.html">Início</a>
+                <a class="nav-link active" aria-current="page" href="index.html">Hardware</a>
+                <a class="nav-link" href="../Reviews/index.html">Reviews</a>
+                <a class="nav-link" href="../Sobre/index.html">Sobre</a>
+
+            </nav>
+        </div>
+
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+
+        <!-- NOTÍCIA PRINCIPAL -->
+        <section class="p-4 p-md-5 mb-4 rounded text-body-emphasis bg-body-secondary">
+
+            <img src="../../imagens/placasdevideo.png"
+                alt="Placa de vídeo instalada em um computador" class="imagem-principal">
+
+            <div class="col-lg-8 px-0">
+
+                <h1 class="display-4 fst-italic">
+                    Placas de vídeo continuam sendo um dos componentes mais importantes para os jogadores de PC.
+                </h1>
+
+                <p class="lead my-3">
+                    Responsáveis pelo processamento gráfico dos computadores, as GPUs têm papel fundamental na
+                    qualidade visual e no desempenho dos jogos. Conheça um pouco mais sobre esse componente.
+                </p>
+
+                <p class="lead mb-0">
+                    <a href="#noticia-placas" class="text-body-emphasis fw-bold">
+                        Continue lendo...
+                    </a>
+                </p>
+
+            </div>
+        </section>
+
+        <!-- CARDS DE NOTÍCIAS -->
+        <div class="row mb-2">
+
+            <!-- CARD PROCESSADORES -->
+            <div class="col-md-6">
+                <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm">
+
+                    <div class="col p-4 d-flex flex-column position-static">
+
+                        <strong class="d-inline-block mb-2 text-primary-emphasis">
+                            Processadores
+                        </strong>
+
+                        <h3 class="mb-0">O que faz um processador ser tão importante?</h3>
+
+                        <div class="mb-1 text-body-secondary">
+                            Hardware
+                        </div>
+
+                        <p class="card-text mb-auto">
+                            Entenda como o CPU trabalha e por que ele influencia diretamente o funcionamento do computador.
+                        </p>
+
+                        <a href="#noticia-processadores" class="icon-link">
+                            Continue lendo...
+                        </a>
+
+                    </div>
+
+                    <div class="col-auto d-none d-lg-block">
+                        <img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=500&q=85"
+                            alt="Componentes de computador" class="imagem-card">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CARD MEMÓRIA RAM -->
+            <div class="col-md-6">
+                <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm">
+
+                    <div class="col p-4 d-flex flex-column position-static">
+
+                        <strong class="d-inline-block mb-2 text-success-emphasis">
+                            Memória
+                        </strong>
+
+                        <h3 class="mb-0">DDR4 ou DDR5: quais são as diferenças?</h3>
+
+                        <div class="mb-1 text-body-secondary">
+                            Hardware
+                        </div>
+
+                        <p class="mb-auto">
+                            As duas gerações de memória RAM possuem características diferentes. Veja o que muda na prática.
+                        </p>
+
+                        <a href="#noticia-memoria" class="icon-link">
+                            Continue lendo...
+                        </a>
+
+                    </div>
+
+                    <div class="col-auto d-none d-lg-block">
+                        <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=500&q=85"
+                            alt="Memória de computador" class="imagem-card">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ARTIGOS E BARRA LATERAL -->
+        <div class="row g-5">
+
+            <!-- COLUNA DOS ARTIGOS -->
+            <div class="col-md-8">
+
+                <h3 class="pb-4 mb-4 fst-italic border-bottom">
+                    Últimas notícias de Hardware
+                </h3>
+
+                <!-- ARTIGO 1 -->
+                <article class="blog-post" id="noticia-processadores">
+
+                    <h2 class="display-5 mb-1">
+                        Processadores: entenda a importância do cérebro do computador.
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        2 de dezembro de 2026 por
+                        <a href="#">Redação EasyWare</a>
+                    </p>
+
+                    <p>
+                        O processador, também conhecido como CPU, é um dos componentes mais importantes de um computador.
+                        Ele é responsável por executar instruções, realizar cálculos e coordenar diversas tarefas
+                        necessárias para o funcionamento do sistema.
+                    </p>
+
+                    <hr>
+
+                    <h3>Mais núcleos significam mais desempenho?</h3>
+
+                    <p>
+                        Os processadores possuem núcleos que permitem executar diferentes tarefas. Em muitos casos,
+                        ter mais núcleos ajuda bastante em atividades como edição de vídeos, renderização e execução
+                        de vários programas ao mesmo tempo.
+                    </p>
+
+                    <p>
+                        Entretanto, a quantidade de núcleos não é o único fator importante. A arquitetura, a frequência
+                        de operação e a eficiência do processador também influenciam seu desempenho. Por isso, comparar
+                        modelos exige observar o conjunto de suas características.
+                    </p>
+
+                </article>
+
+                <!-- ARTIGO 2 -->
+                <article class="blog-post" id="noticia-placas">
+
+                    <h2 class="display-5 mb-1">
+                        Placas de vídeo: por que elas fazem tanta diferença nos jogos?
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        2 de dezembro de 2026 por
+                        <a href="#">Redação EasyWare</a>
+                    </p>
+
+                    <p>
+                        A placa de vídeo, ou GPU, é responsável por processar imagens, efeitos visuais e outros elementos
+                        gráficos exibidos na tela. Para quem gosta de jogar no computador, ela costuma ser um dos
+                        componentes mais importantes na hora de montar uma máquina.
+                    </p>
+
+                    <h3>NVIDIA e AMD no mercado de GPUs</h3>
+
+                    <p>
+                        Duas das principais fabricantes desse segmento são NVIDIA e AMD. Ambas oferecem placas voltadas
+                        para diferentes faixas de preço e desempenho, atendendo desde usuários que procuram jogar em
+                        resolução Full HD até aqueles que desejam utilizar resoluções maiores.
+                    </p>
+
+                    <p>
+                        Além do desempenho tradicional, tecnologias como DLSS e FSR ajudam a melhorar a fluidez dos jogos
+                        por meio de técnicas de reconstrução de imagem. A escolha de uma placa deve considerar também
+                        a quantidade de memória, o consumo de energia e os recursos disponíveis.
+                    </p>
+
+                </article>
+
+                <!-- ARTIGO 3 -->
+                <article class="blog-post" id="noticia-memoria">
+
+                    <h2 class="display-5 mb-1">
+                        DDR4 e DDR5: o que muda entre as gerações de memória RAM?
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        1 de dezembro de 2026 por
+                        <a href="#">Redação EasyWare</a>
+                    </p>
+
+                    <p>
+                        A memória RAM é responsável por armazenar temporariamente os dados que estão sendo utilizados
+                        pelo computador. Ela permite que o processador acesse informações rapidamente enquanto programas
+                        e jogos estão em execução.
+                    </p>
+
+                    <h3>Vale a pena escolher a DDR5?</h3>
+
+                    <p>
+                        A DDR5 é uma geração mais recente e oferece maior largura de banda e velocidades superiores
+                        às da DDR4. Porém, a escolha depende da compatibilidade da placa-mãe e do processador, além
+                        do orçamento disponível.
+                    </p>
+
+                    <p>
+                        Para montar um computador, é importante lembrar que DDR4 e DDR5 não são intercambiáveis:
+                        cada placa-mãe é projetada para trabalhar com um tipo específico de memória.
+                    </p>
+
+                </article>
+
+                <!-- ARTIGO 4 -->
+                <article class="blog-post" id="noticia-ssd">
+
+                    <h2 class="display-5 mb-1">
+                        SSD SATA ou NVMe: entenda as diferenças no armazenamento.
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        30 de novembro de 2026 por
+                        <a href="#">Redação EasyWare</a>
+                    </p>
+
+                    <p>
+                        Os SSDs se tornaram muito populares por oferecerem velocidades superiores às dos tradicionais
+                        HDs mecânicos. Com eles, o computador pode iniciar o sistema, abrir programas e carregar
+                        arquivos com muito mais rapidez.
+                    </p>
+
+                    <h3>Qual modelo escolher?</h3>
+
+                    <p>
+                        Os SSDs SATA utilizam uma conexão mais antiga e possuem velocidades limitadas por essa
+                        interface. Já os modelos NVMe utilizam a conexão PCI Express, permitindo taxas de transferência
+                        muito maiores em equipamentos compatíveis.
+                    </p>
+
+                    <p>
+                        Para tarefas do dia a dia e jogos, ambos podem oferecer uma boa experiência. A escolha ideal
+                        depende do preço, da capacidade de armazenamento e das conexões disponíveis no computador.
+                    </p>
+
+                </article>
+
+                <!-- ARTIGO 5 -->
+                <article class="blog-post" id="noticia-refrigeracao">
+
+                    <h2 class="display-5 mb-1">
+                        Refrigeração do PC: por que manter as temperaturas sob controle?
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        29 de novembro de 2026 por
+                        <a href="#">Redação EasyWare</a>
+                    </p>
+
+                    <p>
+                        Durante o funcionamento, componentes como o processador e a placa de vídeo produzem calor.
+                        Quando a temperatura fica muito alta, o sistema pode reduzir automaticamente o desempenho
+                        para evitar danos.
+                    </p>
+
+                    <h3>Air cooler ou water cooler?</h3>
+
+                    <p>
+                        Existem diferentes soluções para controlar a temperatura do computador. Os air coolers utilizam
+                        dissipadores e ventoinhas, enquanto os water coolers utilizam líquido para transportar o calor
+                        até um radiador.
+                    </p>
+
+                    <p>
+                        Uma boa circulação de ar dentro do gabinete também faz diferença. Organizar os cabos, utilizar
+                        ventoinhas corretamente posicionadas e manter o computador limpo são cuidados que ajudam
+                        na refrigeração.
+                    </p>
+
+                </article>
+
+                <!-- PAGINAÇÃO -->
+                <nav class="blog-pagination">
+                    <a class="btn btn-outline-primary rounded-pill" href="../../blog/index.html">
+                        Voltar ao início
+                    </a>
+
+                    <a class="btn btn-outline-secondary rounded-pill" href="../Reviews/index.html">
+                        Ver reviews
+                    </a>
+                </nav>
+
+            </div>
+
+            <!-- BARRA LATERAL -->
+            <aside class="col-md-4">
+
+                <div class="position-sticky" style="top: 2rem">
+
+
+                    <!-- NOTÍCIAS RECENTES -->
+                    <div>
+
+                        <h4 class="fst-italic">Destaques de Hardware</h4>
+
+                        <ul class="list-unstyled">
+
+                            <li>
+                                <a class="d-flex gap-3 align-items-center py-3 border-top text-decoration-none text-body-emphasis"
+                                    href="#noticia-placas">
+
+                                    <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=300&q=80"
+                                        alt="Placa de vídeo" class="imagem-recente">
+
+                                    <div>
+                                        <h6 class="mb-0">Placas de vídeo e o desempenho nos jogos</h6>
+                                        <small class="text-body-secondary">2/12/2026</small>
+                                    </div>
+
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="d-flex gap-3 align-items-center py-3 border-top text-decoration-none text-body-emphasis"
+                                    href="#noticia-memoria">
+
+                                    <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=300&q=80"
+                                        alt="Memória RAM" class="imagem-recente">
+
+                                    <div>
+                                        <h6 class="mb-0">DDR4 e DDR5: conheça as diferenças</h6>
+                                        <small class="text-body-secondary">1/12/2026</small>
+                                    </div>
+
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="d-flex gap-3 align-items-center py-3 border-top text-decoration-none text-body-emphasis"
+                                    href="#noticia-ssd">
+
+                                    <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=300&q=80"
+                                        alt="Unidade de armazenamento" class="imagem-recente">
+
+                                    <div>
+                                        <h6 class="mb-0">SSD SATA ou NVMe: qual a diferença?</h6>
+                                        <small class="text-body-secondary">30/11/2026</small>
+                                    </div>
+
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- REDES SOCIAIS -->
+                    <div class="p-4">
+
+                        <h4 class="fst-italic">Redes sociais</h4>
+
+                        <ul class="list-unstyled">
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">Facebook</a></li>
+                            <li><a href="#">GitHub</a></li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="py-5 text-center text-body-secondary bg-body-tertiary">
+
+        <p>
+            EasyWare News - Todos os direitos reservados.
+        </p>
+
+        <p class="mb-0">
+            <a href="#">Voltar ao topo</a>
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT DO BOOTSTRAP -->
+    <script src="../../assets/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

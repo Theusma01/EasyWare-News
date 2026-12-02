@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="auto">
+
+<head>
+    <!-- CONFIGURAÇÕES DA PÁGINA -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gomes Post News - Portal de notícias">
+    <title>EasyWare News</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FONTE DOS TÍTULOS -->
+    <link href="https://fonts.googleapis.com/css?family=Playfair+Display:700,900&display=swap" rel="stylesheet">
+
+    <!-- CSS PERSONALIZADO -->
+    <link href="../blog/blog.css" rel="stylesheet">
+
+    <!-- JAVASCRIPT DO TEMA -->
+    <script src="../assets/js/color-modes.js"></script>
+
+    <!-- PERSONALIZAÇÕES VISUAIS -->
+    <style>
+        /* CONFIGURAÇÃO GERAL */
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+
+        /* IMAGEM PRINCIPAL */
+        .imagem-principal {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        /* IMAGENS DOS CARDS */
+        .imagem-card {
+            width: 200px;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        /* MINIATURAS */
+        .imagem-recente {
+            width: 100%;
+            height: 96px;
+            object-fit: cover;
+        }
+
+        /* TÍTULOS DOS ARTIGOS */
+        .blog-post h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* TEXTOS */
+        .blog-post p {
+            line-height: 1.7;
+        }
+
+        /* RODAPÉ */
+        footer {
+            padding: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO DO SITE -->
+    <div class="container">
+
+        <header class="border-bottom lh-1 py-3">
+
+            <div class="row flex-nowrap justify-content-between align-items-center">
+
+                <!-- BOTÃO DE INSCRIÇÃO -->
+                <div class="col-4 pt-1">
+                    <a class="link-secondary" href="#">Inscreva-se</a>
+                </div>
+
+                <!-- NOME DO JORNAL: VOLTA PARA A PÁGINA INICIAL -->
+                <div class="col-4 text-center">
+                    <a class="blog-header-logo text-body-emphasis text-decoration-none" href="index.html">
+                        Easyware News
+                        
+                    </a>
+                </div>
+
+                <!-- PESQUISA E CADASTRO -->
+                <div class="col-4 d-flex justify-content-end align-items-center">
+                    <a class="link-secondary mx-3" href="#">Pesquisar</a>
+                    <a class="btn btn-sm btn-outline-secondary" href="#">Cadastrar-se</a>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- MENU DE NAVEGAÇÃO -->
+        <div class="nav-scroller py-1 mb-3 border-bottom">
+            <nav class="nav nav-underline justify-content-between">
+
+                <a class="nav-link" href="../blog/index.html">Início</a>
+                <a class="nav-link" href="../Paginas/Hardware/index.html">Hardware</a>
+                <a class="nav-link" href="../Paginas/Reviews/index.html">Reviews</a>
+                <a class="nav-link" href="../Paginas/Reviews/index.html">Sobre</a>
+
+            </nav>
+        </div>
+
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+
+        <!-- NOTÍCIA PRINCIPAL -->
+        <section class="p-4 p-md-5 mb-4 rounded text-body-emphasis bg-body-secondary">
+
+            <!-- IMAGEM PRINCIPAL: ALTERE O SRC -->
+            <img src="../imagens/trump2.png" alt="euanoticiacriptomoeda"
+                class="imagem-principal">
+
+            <div class="col-lg-8 px-0">
+
+                <!-- TÍTULO PRINCIPAL -->
+                <h1 class="display-4 fst-italic">
+                    EUA entram com ação para recuperar mais de US$ 1 bilhão em criptomoedas roubadas em ataque à Binance!
+                </h1>
+
+                <!-- RESUMO DA NOTÍCIA -->
+                <p class="lead my-3">
+                    O Departamento de Justiça dos Estados Unidos anunciou nesta segunda-feira (23) que entrou com uma ação para recuperar mais de US$ 1 bilhão em criptomoedas roubadas por hackers norte-coreanos durante um ataque recente à Binance.
+                </p>
+
+                <!-- LINK PARA A NOTÍCIA COMPLETA -->
+                <p class="lead mb-0">
+                    <a href="#" class="text-body-emphasis fw-bold">
+                        Continue lendo...
+                    </a>
+                </p>
+
+            </div>
+        </section>
+
+        <!-- CARDS DE NOTÍCIAS -->
+        <div class="row mb-2">
+
+            <!-- CARD LANTERNAS -->
+            <div class="col-md-6">
+                <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm">
+
+                    <div class="col p-4 d-flex flex-column position-static">
+
+                        <strong class="d-inline-block mb-2 text-primary-emphasis">
+                            Cultura
+                        </strong>
+
+                        <h3 class="mb-0">Feira Coreana em Curitiba</h3>
+
+                        <div class="mb-1 text-body-secondary">
+                            Nov 12
+                        </div>
+
+                        <p class="card-text mb-auto">
+                            Com o apoio do Legislativo, CornDogada Cultural reuniu 40 expositores, gastronomia, dança e atividades de intercâmbio cultural.
+                        </p>
+
+                        <a href="#" class="icon-link">
+                            Continue lendo...
+                        </a>
+
+                    </div>
+
+                    <!-- IMAGEM DO CARD LANTERNAS -->
+                    <div class="col-auto d-none d-lg-block">
+                        <img src="../imagens/imgfeiracoreana.jpg.jpeg" alt="Série Lanternas" class="imagem-card">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CARD INSTAGRAM -->
+            <div class="col-md-6">
+                <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm">
+
+                    <div class="col p-4 d-flex flex-column position-static">
+
+                        <strong class="d-inline-block mb-2 text-success-emphasis">
+                            Tecnologia
+                        </strong>
+
+                        <h3 class="mb-0">Meta</h3>
+
+                        <div class="mb-1 text-body-secondary">
+                            Nov 11
+                        </div>
+
+                        <p class="mb-auto">
+                            Minha semana usando o Muse, a grande aposta da Meta na corrida de IA: 'Útil, mas atrapalhado'.
+                        </p>
+
+                        <a href="#" class="icon-link">
+                            Continue lendo...
+                        </a>
+
+                    </div>
+
+                    <!-- IMAGEM DO CARD META -->
+                    <div class="col-auto d-none d-lg-block">
+                        <img src="../imagens/imgmetaapp.png" alt="Instagram" class="imagem-card">
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ARTIGOS E BARRA LATERAL -->
+        <div class="row g-5">
+
+            <!-- COLUNA DOS ARTIGOS -->
+            <div class="col-md-8">
+
+                <h3 class="pb-4 mb-4 fst-italic border-bottom">
+                    Últimas notícias
+                </h3>
+
+                <!-- ARTIGO 1 -->
+                <article class="blog-post">
+
+                    <h2 class="display-5 mb-1">
+                        Jensen Huang é aplaudido por funcionários no retorno à Nvidia.
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        23 de novembro de 2026 por
+                        <a href="#">G1</a>
+                    </p>
+
+                    <p>
+                        Um vídeo que circula nas redes sociais mostra o presidente-executivo da Nvidia, Jensen Huang, sendo recebido com aplausos pelos funcionários ao retornar à sede da empresa. A volta do executivo foi anunciada nesta segunda-feira (23), após o conselho de administração aprovar por unanimidade sua recondução ao comando da companhia.
+
+
+                    </p>
+
+                    <hr>
+
+                    <h3>Desenvolvimento da notícia</h3>
+
+                    <p>
+                        Após o anúncio, as ações da Nvidia disparavam mais de 35% por volta das 12h30 (horário de Brasília). A notícia também impulsionou o setor de tecnologia: o Nasdaq 100, índice que reúne algumas das maiores empresas do segmento, subia cerca de 6,6%. A decisão marca uma reviravolta na posição do conselho de administração da Nvidia, que havia descartado a volta de Huang poucos dias antes.
+                        Segundo a empresa, o retorno foi aprovado por unanimidade após uma série de reuniões com o executivo. “O conselho ficou satisfeito com a franqueza de Huang e sua capacidade de liderar a Nvidia.”
+
+                       "O conselho acredita que Jensen é a pessoa certa para liderar a Nvidia e que seu retorno atende aos interesses de nossos acionistas, funcionários, parceiros e clientes", afirmou Harvey Jones, presidente do conselho de administração, em comunicado.
+
+                        Jones também agradeceu a Colette Kress, que assumiu interinamente o comando da companhia e continuará no cargo de diretora financeira. Jones, por sua vez, permanecerá à frente do conselho.
+                        A Nvidia informou ainda que consultou autoridades de alto escalão do governo americano antes de aprovar o retorno de Huang.
+                    </p>
+
+                </article>
+
+                <!-- ARTIGO 2 -->
+                <article class="blog-post">
+
+                    <h2 class="display-5 mb-1">
+                        A falha crítica descoberta na linguagem de programação usada por 90% das grandes empresas do mundo
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        12 de novembro de 2026 por
+                        <a href="#">Redação</a>
+                    </p>
+
+                    <p>
+                        A mesma empresa emergente do setor de tecnologia que descobriu uma vulnerabilidade no PHP utilizou inteligência artificial para descobrir uma falha crítica de software em uma das linguagens de programação mais populares do mundo.
+                    </p>
+
+                    <h3>Informações adicionais</h3>
+
+                    <p>
+                        Uma empresa de cibersegurança utilizou inteligência artificial (IA) para descobrir uma vulnerabilidade crítica na popular linguagem de programação Java.
+
+A empresa emergente no setor de tecnologia Calif encontrou a falha nas funções de memórias do Java. Esta é a mesma companhia que identificou recentemente uma vulnerabilidade de cibersegurança em outra linguagem de programação (PHP).
+
+O Java é uma linguagem popular, utilizada pela maioria das principais empresas do mundo, como a Apple e a Amazon, além de muitos bancos, governos e hospitais.
+A descoberta surge após uma série de graves problemas tecnológicos, que incluíram a interrupção em massa dos serviços da Microsoft.
+
+Na terça-feira (17), a Agência de Segurança Nacional dos Estados Unidos (NSA, na sigla em inglês) informou que suas comunicações internas ficaram fora de serviço devido a uma "manutenção programada de rotina".
+
+A agência não especificou se a interrupção dos serviços tinha relação com o erro detectado na linguagem Java.
+
+A Apple também informou que diversos dos seus serviços foram totalmente interrompidos devido a uma atualização interna. E, paralelamente, uma falha de rede provocou o cancelamento de todos os voos nos Estados Unidos.
+Com ajuda da IA, a Calif descobriu uma grave vulnerabilidade de segurança, batizada por eles de Java4Shell. Ela permitia a um adversário executar remotamente comandos indesejados no sistema de memória do Java.
+
+Neste caso, o adversário foi o modelo GPT-6 Cyber da OpenAI, lançado recentemente e que ainda não está disponível para o público.
+
+A Oracle, proprietária do Java, publicou na terça-feira (17) uma "atualização crítica" que, segundo a empresa, contém correções de vulnerabilidades de segurança, incluindo a falha recém-descoberta.
+Até o momento, não se sabe ao certo se alguma plataforma ou empresa foi afetada por este incidente.
+
+Mas a vulnerabilidade do Java continua sendo uma grande preocupação para os especialistas em cibersegurança. Eles afirmam que sobrecarregar a memória de um sistema é um dos meios mais comuns utilizados pelos hackers para explorar ou derrubar um sistema.
+
+A BBC entrou em contato com a Oracle, pedindo comentários a respeito.
+
+Praticamente todos os setores críticos, incluindo os bancos, os sistemas de segurança nacional, a aviação e as telecomunicações, dependem do Java.
+
+A investigação da Calif indicou que a linguagem de programação e o sistema de informática, lançados pela primeira vez em 1995, são, agora, o "motor da economia moderna".
+
+
+
+                    </p>
+
+                </article>
+
+                <!-- ARTIGO 3 -->
+                <article class="blog-post">
+
+                    <h2 class="display-5 mb-1">
+                        O aguardado Grand Theft Auto VI (GTA 6) finalmente está pronto e será lançado oficialmente na
+                        próxima quinta-feira, 19 de novembro de 2026.
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        11 de novembro de 2026 por
+                        <a href="#">Omelete</a>
+                    </p>
+
+                    <p>
+                        O desenvolvimento principal do jogo foi concluído com sucesso e alcançou o estado "Gold". A
+                        estreia acontece após 13 anos de espera desde o lançamento do jogo anterior da franquia.
+                        Abaixo estão os detalhes sobre plataformas, horários e números históricos do lançamento:
+
+                        Plataformas e Como Jogar
+
+                        PlayStation 5 e Xbox Series X|S: O jogo terá versões nativas desenvolvidas especificamente para
+                        os consoles da nova geração. O pré-carregamento digital já está liberado para os compradores
+                        antecipados.
+                        Xbox One: Não haverá versão física ou instalável para o aparelho antigo. Os usuários da geração
+                        anterior poderão jogar apenas por streaming através do Xbox Cloud Gaming, que rodará com a
+                        qualidade gráfica do Xbox Series S.
+                        Computadores (PC): A Rockstar Games ainda não lançou o jogo nesta plataforma. Rumores apontam
+                        que a versão nativa de PC deve chegar apenas no primeiro trimestre de 2027.
+                        Horários de Estreia no Brasil
+                        Consoles da Nova Geração: O game estará disponível a partir da meia-noite local, na virada de
+                        quarta-feira (18) para quinta-feira (19).
+                        Nuvem (Xbox One): A transmissão via streaming começará um pouco mais tarde, a partir das 3h da
+                        manhã (horário de Brasília) do dia 19.
+                        Recordes e Impacto Econômico
+                        Receita Bilionária: GTA 6 ultrapassou a marca de US$ 1 bilhão em faturamento apenas com a
+                        pré-venda, superando com folga o recorde anterior estabelecido por Cyberpunk 2077.
+                        Vendas Históricas: A consultoria Sensor Tower estima que mais de 10,3 milhões de cópias já foram
+                        reservadas antes da estreia nas lojas. Desse total, cerca de 75% pertencem ao PlayStation 5 e
+                        25% ao Xbox.
+                        Preço: No mercado brasileiro, a versão digital padrão do game está sendo vendida por R$ 449,90.
+                        A história se passará no estado fictício de Leonida, com foco na região de Vice City,
+                        acompanhando a trajetória da dupla de protagonistas criminosos Jason e Lucia.
+
+                    </p>
+
+                </article>
+
+                <!-- PAGINAÇÃO -->
+                <nav class="blog-pagination">
+                    <a class="btn btn-outline-primary rounded-pill" href="#">
+                        Notícias anteriores
+                    </a>
+
+                    <a class="btn btn-outline-secondary rounded-pill" href="#">
+                        Próximas notícias
+                    </a>
+                </nav>
+
+            </div>
+
+            <!-- BARRA LATERAL -->
+            <aside class="col-md-4">
+
+                <div class="position-sticky" style="top: 2rem">
+
+                    <!-- SOBRE O JORNAL -->
+                    <div class="p-4 mb-3 bg-body-tertiary rounded">
+
+                        <h4 class="fst-italic">Sobre</h4>
+
+                        <p class="mb-0">
+                            O EasyWare nasceu com uma proposta simples: tornar o universo da tecnologia mais fácil de entender.
+
+Com tantos componentes, produtos e novidades surgindo constantemente, acompanhar tudo nem sempre é fácil. Por isso, acreditamos que informação de qualidade deve ser acessível a todos, independentemente do nível de conhecimento.
+
+Aqui você encontra notícias, guias, análises e curiosidades sobre hardware, computadores e tecnologia, sempre de forma clara, direta e descomplicada.
+
+Nosso objetivo é ajudar você a entender melhor a tecnologia, fazer escolhas conscientes e descobrir o que realmente vale a pena.
+
+Sem complicação. - Sem excesso de termos técnicos. Apenas tecnologia explicada de forma simples.
+                        </p>
+
+                    </div>
+
+                    <!-- NOTÍCIAS RECENTES -->
+                    <div>
+
+                        <h4 class="fst-italic">Notícias recentes</h4>
+
+                        <ul class="list-unstyled">
+
+                            <!-- NOTÍCIA RECENTE 1 -->
+                            <li>
+                                <a class="d-flex gap-3 align-items-center py-3 border-top text-decoration-none text-body-emphasis"
+                                    href="#">
+
+                                    <img src="../imagens/imagemataquehacker.png" alt="Notícia 1" class="imagem-recente">
+
+                                    <div>
+                                        <h6 class="mb-0">Ataque hacker tira do ar serviços de previdência e benefícios do governo britânico</h6>
+                                        <small class="text-body-secondary">13/11/2026</small>
+                                    </div>
+
+                                </a>
+                            </li>
+
+                            <!-- NOTÍCIA RECENTE 2 -->
+                            <li>
+                                <a class="d-flex gap-3 align-items-center py-3 border-top text-decoration-none text-body-emphasis"
+                                    href="#">
+
+                                    <img src="../imagens/fakenewsdora.png" alt="Notícia 2" class="imagem-recente">
+
+                                    <div>
+                                        <h6 class="mb-0">É FAKE vídeo de balões de Dora Aventureira e agentes do ICE em desfile de Ação de Graças de Nova York; cena foi criada com IA</h6>
+                                        <small class="text-body-secondary">12/11/2026</small>
+                                    </div>
+
+                                </a>
+                            </li>
+
+                            <!-- NOTÍCIA RECENTE 3 -->
+                            <li>
+                                <a class="d-flex gap-3 align-items-center py-3 border-top text-decoration-none text-body-emphasis"
+                                    href="#">
+
+                                    <img src="../imagens/trumpnvidia.png" alt="Notícia 3" class="imagem-recente">
+
+                                    <div>
+                                        <h6 class="mb-0">Por que Trump pressionou pela volta de Jensen Huang à chefia da Nvidia</h6>
+                                        <small class="text-body-secondary">11/11/2026</small>
+                                    </div>
+
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- REDES SOCIAIS -->
+                    <div class="p-4">
+
+                        <h4 class="fst-italic">Redes sociais</h4>
+
+                        <ul class="list-unstyled">
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">Facebook</a></li>
+                            <li><a href="https://github.com/Theusma01" target="_blank">GitHub</a></li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="py-5 text-center text-body-secondary bg-body-tertiary">
+
+        <p>
+            EasyWare News - Todos os direitos reservados.
+        </p>
+
+        <p class="mb-0">
+            <a href="#">Voltar ao topo</a>
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT DO BOOTSTRAP -->
+    <script src="../assets/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,606 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="auto">
+
+<head>
+    <!-- CONFIGURAÇÕES DA PÁGINA -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EasyWare News - Reviews e análises de hardware">
+    <title>Reviews - EasyWare News</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="../../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FONTE DOS TÍTULOS -->
+    <link href="https://fonts.googleapis.com/css?family=Playfair+Display:700,900&display=swap" rel="stylesheet">
+
+    <!-- CSS PERSONALIZADO -->
+    <link href="../../blog/blog.css" rel="stylesheet">
+
+    <!-- JAVASCRIPT DO TEMA -->
+    <script src="../../assets/js/color-modes.js"></script>
+
+    <!-- PERSONALIZAÇÕES VISUAIS -->
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .imagem-principal {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .imagem-card {
+            width: 200px;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .imagem-recente {
+            width: 100%;
+            height: 96px;
+            object-fit: cover;
+        }
+
+        .blog-post h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .blog-post p {
+            line-height: 1.7;
+        }
+
+        footer {
+            padding: 40px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO DO SITE -->
+    <div class="container">
+
+        <header class="border-bottom lh-1 py-3">
+
+            <div class="row flex-nowrap justify-content-between align-items-center">
+
+                <div class="col-4 pt-1">
+                    <a class="link-secondary" href="#">Inscreva-se</a>
+                </div>
+
+                <div class="col-4 text-center">
+                    <a class="blog-header-logo text-body-emphasis text-decoration-none"
+                        href="../../blog/index.html">
+                        Easyware News
+                    </a>
+                </div>
+
+                <div class="col-4 d-flex justify-content-end align-items-center">
+                    <a class="link-secondary mx-3" href="#">Pesquisar</a>
+                    <a class="btn btn-sm btn-outline-secondary" href="#">Cadastrar-se</a>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MENU DE NAVEGAÇÃO -->
+        <div class="nav-scroller py-1 mb-3 border-bottom">
+
+            <nav class="nav nav-underline justify-content-between">
+
+                <a class="nav-link" href="../../blog/index.html">Início</a>
+                <a class="nav-link" href="../Hardware/index.html">Hardware</a>
+                <a class="nav-link active" aria-current="page" href="index.html">Reviews</a>
+                <a class="nav-link" href="../Sobre/index.html">Sobre</a>
+
+            </nav>
+
+        </div>
+
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+
+        <!-- REVIEW PRINCIPAL -->
+        <section class="p-4 p-md-5 mb-4 rounded text-body-emphasis bg-body-secondary">
+
+            <!-- IMAGEM PRINCIPAL -->
+            <img src="../../imagens/rtx5050VSrx7600.png"
+                alt="Placas de vídeo para computadores" class="imagem-principal">
+
+            <div class="col-lg-8 px-0">
+
+                <h1 class="display-4 fst-italic">
+                    RTX 5050 vs RX 7600: qual placa de vídeo oferece a melhor experiência?
+                </h1>
+
+                <p class="lead my-3">
+                    Colocamos lado a lado duas placas de vídeo populares entre quem procura montar um computador
+                    para jogos em Full HD. Confira os principais pontos de cada modelo.
+                </p>
+
+                <p class="lead mb-0">
+                    <a href="#review-5050" class="text-body-emphasis fw-bold">
+                        Continue lendo...
+                    </a>
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- CARDS DE REVIEWS -->
+        <div class="row mb-2">
+
+            <!-- CARD RX 9050 -->
+            <div class="col-md-6">
+
+                <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm">
+
+                    <div class="col p-4 d-flex flex-column position-static">
+
+                        <strong class="d-inline-block mb-2 text-primary-emphasis">
+                            Análise de GPU
+                        </strong>
+
+                        <h3 class="mb-0">
+                            O que achamos da Radeon RX 9050?
+                        </h3>
+
+                        <div class="mb-1 text-body-secondary">
+                            Review
+                        </div>
+
+                        <p class="card-text mb-auto">
+                            Uma análise sobre a proposta, os recursos e o posicionamento da placa de vídeo da AMD.
+                        </p>
+
+                        <a href="#review-9050" class="icon-link">
+                            Continue lendo...
+                        </a>
+
+                    </div>
+
+                    <div class="col-auto d-none d-lg-block">
+
+                        <img src="../../imagens/rx9050.png"
+                            alt="Placa de vídeo" class="imagem-card">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CARD PROCESSADORES -->
+            <div class="col-md-6">
+
+                <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm">
+
+                    <div class="col p-4 d-flex flex-column position-static">
+
+                        <strong class="d-inline-block mb-2 text-success-emphasis">
+                            Processadores
+                        </strong>
+
+                        <h3 class="mb-0">
+                            Ryzen 5 ou Ryzen 7: qual escolher?
+                        </h3>
+
+                        <div class="mb-1 text-body-secondary">
+                            Review
+                        </div>
+
+                        <p class="mb-auto">
+                            Entenda as diferenças entre as duas categorias e descubra qual combina com seu computador.
+                        </p>
+
+                        <a href="#review-ryzen" class="icon-link">
+                            Continue lendo...
+                        </a>
+
+                    </div>
+
+                    <div class="col-auto d-none d-lg-block">
+
+                        <img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=500&q=85"
+                            alt="Componentes de computador" class="imagem-card">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ARTIGOS E BARRA LATERAL -->
+        <div class="row g-5">
+
+            <!-- COLUNA DOS REVIEWS -->
+            <div class="col-md-8">
+
+                <h3 class="pb-4 mb-4 fst-italic border-bottom">
+                    Análises e comparativos
+                </h3>
+
+                <!-- REVIEW 1 -->
+                <article class="blog-post" id="review-5050">
+
+                    <h2 class="display-5 mb-1">
+                        RTX 5050 vs RX 7600: qual placa de vídeo vale mais a pena?
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        2 de dezembro de 2026 por
+                        <a href="#">Redação EasyWare</a>
+                    </p>
+
+                    <p>
+                        Escolher uma placa de vídeo pode ser uma das decisões mais importantes na montagem de um
+                        computador gamer. Entre as opções disponíveis no mercado, a GeForce RTX 5050 e a Radeon
+                        RX 7600 representam alternativas para quem deseja jogar em resolução Full HD.
+                    </p>
+
+                    <hr>
+
+                    <h3>Desempenho e tecnologias</h3>
+
+                    <p>
+                        A RTX 5050 faz parte da linha GeForce da NVIDIA e oferece recursos como DLSS e tecnologias
+                        de aceleração gráfica. Esses recursos podem ajudar a melhorar a experiência em jogos
+                        compatíveis.
+                    </p>
+
+                    <p>
+                        Já a RX 7600 pertence à família Radeon da AMD e utiliza tecnologias como FSR para auxiliar
+                        na reconstrução de imagem e na fluidez dos jogos.
+                    </p>
+
+                    <p>
+                        Na comparação, é importante observar que o desempenho pode variar bastante de acordo com
+                        o jogo, as configurações gráficas e os drivers utilizados.
+                    </p>
+
+                    <h3>Qual escolher?</h3>
+
+                    <p>
+                        A escolha depende principalmente do preço encontrado, dos recursos desejados e dos jogos
+                        que serão utilizados. A RTX 5050 pode ser interessante para quem valoriza os recursos da
+                        NVIDIA, enquanto a RX 7600 também merece atenção quando aparece por um preço competitivo.
+                    </p>
+
+                    <p>
+                        Nosso conselho é não escolher apenas pelo nome ou pela marca: comparar testes independentes
+                        e preços é fundamental para fazer uma boa compra.
+                    </p>
+
+                </article>
+
+                <!-- REVIEW 2 -->
+                <article class="blog-post" id="review-9050">
+
+                    <h2 class="display-5 mb-1">
+                        O que achamos da Radeon RX 9050? Uma opção interessante para jogos?
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        1 de dezembro de 2026 por
+                        <a href="#">Redação EasyWare</a>
+                    </p>
+
+                    <p>
+                        A AMD continua apostando em placas de vídeo voltadas para diferentes faixas de consumidores.
+                        A Radeon RX 9050 aparece como uma alternativa para quem procura montar um computador gamer
+                        sem gastar tanto quanto em modelos mais caros.
+                    </p>
+
+                    <h3>O que chama atenção?</h3>
+
+                    <p>
+                        Um dos pontos que merece atenção é o custo de aquisição. Em uma montagem de computador,
+                        economizar na placa de vídeo pode permitir investir em outros componentes, como um processador
+                        melhor, mais memória RAM ou um SSD de maior capacidade.
+                    </p>
+
+                    <p>
+                        Também é importante observar a compatibilidade com tecnologias gráficas, o consumo de energia
+                        e a quantidade de memória disponível.
+                    </p>
+
+                    <h3>Vale a pena considerar?</h3>
+
+                    <p>
+                        Uma placa de vídeo não deve ser avaliada apenas pela sua posição dentro de uma linha de
+                        produtos. O preço praticado e o desempenho em jogos reais são fatores fundamentais.
+                    </p>
+
+                    <p>
+                        Nossa avaliação é que a RX 9050 merece ser analisada com atenção por quem procura uma
+                        configuração econômica. Entretanto, antes da compra, vale conferir testes independentes
+                        e comparar alternativas da mesma faixa de preço.
+                    </p>
+
+                </article>
+
+                <!-- REVIEW 3 -->
+                <article class="blog-post" id="review-ryzen">
+
+                    <h2 class="display-5 mb-1">
+                        Ryzen 5 vs Ryzen 7: vale a pena investir em um processador mais potente?
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        30 de novembro de 2026 por
+                        <a href="#">Redação EasyWare</a>
+                    </p>
+
+                    <p>
+                        Na hora de montar um computador, escolher o processador correto pode fazer bastante diferença.
+                        As linhas Ryzen 5 e Ryzen 7 da AMD são bastante conhecidas entre usuários que procuram
+                        desempenho para jogos e produtividade.
+                    </p>
+
+                    <h3>Qual é a diferença?</h3>
+
+                    <p>
+                        De maneira geral, os Ryzen 5 atendem muito bem a diversas tarefas do cotidiano e também
+                        podem oferecer ótimo desempenho em jogos.
+                    </p>
+
+                    <p>
+                        Os Ryzen 7 costumam oferecer mais núcleos e recursos, dependendo da geração e do modelo.
+                        Isso pode representar uma vantagem em atividades que utilizam vários núcleos do processador,
+                        como edição de vídeo e renderização.
+                    </p>
+
+                    <h3>Nosso veredito</h3>
+
+                    <p>
+                        Para quem pretende montar um PC principalmente para jogar, um Ryzen 5 moderno pode ser
+                        suficiente. Já quem trabalha com programas mais exigentes ou realiza várias tarefas ao
+                        mesmo tempo pode aproveitar melhor um Ryzen 7.
+                    </p>
+
+                </article>
+
+                <!-- REVIEW 4 -->
+                <article class="blog-post" id="review-ram">
+
+                    <h2 class="display-5 mb-1">
+                        16 GB ou 32 GB de memória RAM: qual configuração escolher?
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        29 de novembro de 2026 por
+                        <a href="#">Redação EasyWare</a>
+                    </p>
+
+                    <p>
+                        A memória RAM influencia diretamente a capacidade do computador de lidar com várias tarefas
+                        simultaneamente. Por isso, escolher a quantidade adequada pode melhorar bastante a experiência
+                        de utilização.
+                    </p>
+
+                    <h3>16 GB ainda são suficientes?</h3>
+
+                    <p>
+                        Para navegação, estudos, programas comuns e diversos jogos, 16 GB ainda podem oferecer uma
+                        experiência satisfatória.
+                    </p>
+
+                    <p>
+                        Entretanto, 32 GB oferecem mais espaço para executar programas pesados, manter várias
+                        aplicações abertas e utilizar jogos que consomem bastante memória.
+                    </p>
+
+                    <h3>Qual configuração recomendamos?</h3>
+
+                    <p>
+                        Para computadores de entrada e intermediários, 16 GB podem ser um bom ponto de partida.
+                        Já para quem deseja mais folga em multitarefa e pretende manter o computador por vários anos,
+                        32 GB podem ser um investimento interessante.
+                    </p>
+
+                </article>
+
+                <!-- REVIEW 5 -->
+                <article class="blog-post" id="review-ssd">
+
+                    <h2 class="display-5 mb-1">
+                        SSD NVMe: será que realmente vale investir em um modelo mais rápido?
+                    </h2>
+
+                    <p class="blog-post-meta">
+                        28 de novembro de 2026 por
+                        <a href="#">Redação EasyWare</a>
+                    </p>
+
+                    <p>
+                        Os SSDs NVMe ganharam espaço no mercado por oferecerem altas velocidades de leitura e
+                        gravação. Atualmente, eles são uma escolha bastante popular em computadores novos.
+                    </p>
+
+                    <h3>Velocidade faz tanta diferença?</h3>
+
+                    <p>
+                        Em atividades como transferências de arquivos grandes, edição de vídeos e trabalhos
+                        profissionais, um SSD NVMe mais rápido pode representar uma vantagem.
+                    </p>
+
+                    <p>
+                        Já para tarefas comuns e carregamento de muitos jogos, a diferença entre modelos NVMe
+                        pode ser menos perceptível do que os números divulgados nas especificações sugerem.
+                    </p>
+
+                    <h3>Vale a pena comprar?</h3>
+
+                    <p>
+                        Nossa recomendação é priorizar uma boa capacidade de armazenamento e um modelo confiável.
+                        Nem sempre pagar muito mais por velocidades extremamente altas representa uma vantagem
+                        significativa para todos os usuários.
+                    </p>
+
+                </article>
+
+                <!-- PAGINAÇÃO -->
+                <nav class="blog-pagination">
+
+                    <a class="btn btn-outline-primary rounded-pill" href="../../blog/index.html">
+                        Voltar ao início
+                    </a>
+
+                    <a class="btn btn-outline-secondary rounded-pill" href="../Hardware/index.html">
+                        Ver Hardware
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <!-- BARRA LATERAL -->
+            <aside class="col-md-4">
+
+                <div class="position-sticky" style="top: 2rem">
+
+                    <!-- DESTAQUES -->
+                    <div>
+
+                        <h4 class="fst-italic">
+                            Reviews em destaque
+                        </h4>
+
+                        <ul class="list-unstyled">
+
+                            <!-- DESTAQUE 1 -->
+                            <li>
+
+                                <a class="d-flex gap-3 align-items-center py-3 border-top text-decoration-none text-body-emphasis"
+                                    href="#review-5050">
+
+                                    <img src="../../imagens/rtx5050VSrx7600.png"
+                                        alt="Placa de vídeo" class="imagem-recente">
+
+                                    <div>
+
+                                        <h6 class="mb-0">
+                                            RTX 5050 vs RX 7600: comparação
+                                        </h6>
+
+                                        <small class="text-body-secondary">
+                                            02/12/2026
+                                        </small>
+
+                                    </div>
+
+                                </a>
+
+                            </li>
+
+                            <!-- DESTAQUE 2 -->
+                            <li>
+
+                                <a class="d-flex gap-3 align-items-center py-3 border-top text-decoration-none text-body-emphasis"
+                                    href="#review-9050">
+
+                                    <img src="../../imagens/rx9050.png"
+                                        alt="Hardware de computador" class="imagem-recente">
+
+                                    <div>
+
+                                        <h6 class="mb-0">
+                                            O que achamos da RX 9050?
+                                        </h6>
+
+                                        <small class="text-body-secondary">
+                                            01/12/2026
+                                        </small>
+
+                                    </div>
+
+                                </a>
+
+                            </li>
+
+                            <!-- DESTAQUE 3 -->
+                            <li>
+
+                                <a class="d-flex gap-3 align-items-center py-3 border-top text-decoration-none text-body-emphasis"
+                                    href="#review-ryzen">
+
+                                    <img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=300&q=80"
+                                        alt="Processador de computador" class="imagem-recente">
+
+                                    <div>
+
+                                        <h6 class="mb-0">
+                                            Ryzen 5 ou Ryzen 7?
+                                        </h6>
+
+                                        <small class="text-body-secondary">
+                                            30/11/2026
+                                        </small>
+
+                                    </div>
+
+                                </a>
+
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                    <!-- REDES SOCIAIS -->
+                    <div class="p-4">
+
+                        <h4 class="fst-italic">
+                            Redes sociais
+                        </h4>
+
+                        <ul class="list-unstyled">
+
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">Facebook</a></li>
+                            <li><a href="https://github.com/Theusma01" target="_blank">GitHub</a></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="py-5 text-center text-body-secondary bg-body-tertiary">
+
+        <p>
+            EasyWare News - Todos os direitos reservados.
+        </p>
+
+        <p class="mb-0">
+            <a href="#">Voltar ao topo</a>
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT DO BOOTSTRAP -->
+    <script src="../../assets/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
